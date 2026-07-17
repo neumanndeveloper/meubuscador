@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "titulo": "Clima PRO",
+    "descricao": "Aplicativo completo de previsão do tempo com gráficos e favoritos.",
+    "categoria": "Apps",
+    "url": "apps/clima/index.html",
+    "palavras": "clima tempo chuva sol previsão meteorologia temperatura",
+    "icone": "🌤️"
+  },
+  {
+    "id": 2,
+    "titulo": "Rádio Online",
+    "descricao": "Ouça rádios do Brasil organizadas por estado e gênero.",
+    "categoria": "Apps",
+    "url": "https://nildoneumann.github.io/RadioPro/index.html",
+    "palavras": "rádio música fm am online brasil",
+    "icone": "📻"
+  },
+  {
+    "id": 3,
+    "titulo": "Gerador de QR Code",
+    "descricao": "Crie e leia QR Codes diretamente no navegador.",
+    "categoria": "Apps",
+    "url": "apps/qrcode/index.html",
+    "palavras": "qr code scanner câmera leitor pix",
+    "icone": "📱"
+  },
+  {
+    "id": 4,
+    "titulo": "Editor HTML",
+    "descricao": "Editor para criar, editar e visualizar páginas HTML.",
+    "categoria": "Apps",
+    "url": "apps/editor/index.html",
+    "palavras": "html css javascript editor vscode código",
+    "icone": "💻"
+  },
+  {
+    "id": 5,
+    "titulo": "Controle de Gastos",
+    "descricao": "Gerencie receitas e despesas pessoais.",
+    "categoria": "Apps",
+    "url": "apps/gastos/index.html",
+    "palavras": "dinheiro finanças orçamento despesas receitas",
+    "icone": "💰"
+  },
+  {
+    "id": 6,
+    "titulo": "Manual HTML",
+    "descricao": "Curso completo de HTML5.",
+    "categoria": "Documentos",
+    "url": "docs/html.pdf",
+    "palavras": "html css javascript curso apostila",
+    "icone": "📄"
+  },
+  {
+    "id": 7,
+    "titulo": "Manual CSS",
+    "descricao": "Guia completo de CSS moderno.",
+    "categoria": "Documentos",
+    "url": "docs/css.pdf",
+    "palavras": "css flexbox grid animações",
+    "icone": "📘"
+  },
+  {
+    "id": 8,
+    "titulo": "JavaScript Moderno",
+    "descricao": "Material completo de JavaScript.",
+    "categoria": "Documentos",
+    "url": "docs/javascript.pdf",
+    "palavras": "javascript js programação web",
+    "icone": "📙"
+  },
+  {
+    "id": 9,
+    "titulo": "GitHub",
+    "descricao": "Hospedagem de projetos Git.",
+    "categoria": "Sites",
+    "url": "https://github.com",
+    "palavras": "github git programação código repositório",
+    "icone": "🌐"
+  },
+  {
+    "id": 10,
+    "titulo": "MDN Web Docs",
+    "descricao": "Documentação oficial para tecnologias Web.",
+    "categoria": "Sites",
+    "url": "https://developer.mozilla.org/",
+    "palavras": "html css javascript documentação mdn",
+    "icone": "📚"
+  },
+  {
+    "id": 11,
+    "titulo": "Stack Overflow",
+    "descricao": "Comunidade de perguntas e respostas para programadores.",
+    "categoria": "Sites",
+    "url": "https://stackoverflow.com",
+    "palavras": "programação dúvidas código stackoverflow",
+    "icone": "🧑‍💻"
+  },
+  {
+    "id": 12,
+    "titulo": "Google",
+    "descricao": "Mecanismo de busca.",
+    "categoria": "Sites",
+    "url": "https://google.com",
+    "palavras": "google pesquisa internet buscador",
+    "icone": "🔍"
+  },
+  {
+    "id": 13,
+    "titulo": "Lista de Compras",
+    "descricao": "Itens para comprar no mercado.",
+    "categoria": "Notas",
+    "url": "#",
+    "palavras": "mercado compras alimentos",
+    "icone": "📝"
+  },
+  {
+    "id": 14,
+    "titulo": "Projetos PWA",
+    "descricao": "Coleção dos meus aplicativos PWA.",
+    "categoria": "Notas",
+    "url": "#",
+    "palavras": "pwa aplicativos html javascript",
+    "icone": "📂"
+  },
+  {
+    "id": 15,
+    "titulo": "Backup",
+    "descricao": "Links importantes para backup.",
+    "categoria": "Notas",
+    "url": "#",
+    "palavras": "backup nuvem arquivos segurança",
+    "icone": "☁️"
+  }
+]

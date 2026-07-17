@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Meu Buscador</title>
+
+<meta name="theme-color" content="#0f172a">
+
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header class="topo">
+
+<button id="temaBtn" title="Alterar tema">
+🌙
+</button>
+
+<h2>Meu Buscador</h2>
+
+<button id="favoritosBtn" title="Favoritos">
+⭐
+</button>
+
+</header>
+
+<main>
+
+<section class="hero">
+
+<div class="logo">
+
+🔎
+
+<h1>Meu Buscador</h1>
+
+<p>Pesquise seus aplicativos, documentos, sites e anotações.</p>
+
+</div>
+
+<div class="caixaPesquisa">
+
+<input
+id="pesquisa"
+type="search"
+placeholder="Pesquisar..."
+autocomplete="off">
+
+<button id="buscar">
+
+Pesquisar
+
+</button>
+
+</div>
+
+<div class="categorias">
+
+<button class="categoria ativa" data-cat="Todos">
+
+Todos
+
+</button>
+
+<button class="categoria" data-cat="Apps">
+
+Apps
+
+</button>
+
+<button class="categoria" data-cat="Sites">
+
+Sites
+
+</button>
+
+<button class="categoria" data-cat="Documentos">
+
+Documentos
+
+</button>
+
+<button class="categoria" data-cat="Notas">
+
+Notas
+
+</button>
+
+</div>
+
+<div id="contador">
+
+0 resultados
+
+</div>
+
+</section>
+
+<section id="historicoCard" class="card">
+
+<div class="tituloCard">
+
+<h3>
+
+🕒 Histórico
+
+</h3>
+
+<button id="limparHistorico">
+
+Limpar
+
+</button>
+
+</div>
+
+<ul id="historico">
+
+<li>Nenhuma pesquisa.</li>
+
+</ul>
+
+</section>
+
+<section id="favoritosCard" class="card">
+
+<div class="tituloCard">
+
+<h3>
+
+⭐ Favoritos
+
+</h3>
+
+</div>
+
+<div id="favoritos">
+
+Nenhum favorito.
+
+</div>
+
+</section>
+
+<section id="resultados">
+
+<div class="vazio">
+
+Digite algo para começar a pesquisar.
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<div>
+
+Meu Buscador Local
+
+</div>
+
+<div>
+
+Versão 1.0
+
+</div>
+
+</footer>
+
+<template id="resultadoTemplate">
+
+<article class="resultado">
+
+<div class="icone">
+
+📄
+
+</div>
+
+<div class="conteudo">
+
+<h2 class="titulo"></h2>
+
+<p class="descricao"></p>
+
+<div class="tags">
+
+<span class="categoriaTag"></span>
+
+</div>
+
+</div>
+
+<div class="acoes">
+
+<button class="abrir">
+
+Abrir
+
+</button>
+
+<button class="favoritar">
+
+⭐
+
+</button>
+
+</div>
+
+</article>
+
+</template>
+
+<script src="script.js"></script>
+
+</body>
+</html>
